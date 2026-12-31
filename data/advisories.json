@@ -1,0 +1,496 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-31T18:14:42Z",
+ "items": [
+  {
+   "id": "cisa-cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console…",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "published": "2026-12-30T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-13403",
+    "CVE-2026-94182",
+    "CVE-2026-107101",
+    "CVE-2026-107105",
+    "CVE-2026-149566",
+    "CVE-2026-160616",
+    "CVE-2026-160618",
+    "CVE-2026-160619"
+   ]
+  },
+  {
+   "id": "CIVN-2026-0638",
+   "title": "Information Disclosure Vulnerability in CrelioHealth LIMS",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0638",
+   "source": "CERT-In",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "HIGH",
+   "cves": [
+    "CVE-2026-162418"
+   ]
+  },
+  {
+   "id": "CIVN-2026-0637",
+   "title": "Broken Object Level Authorization (BOLA) Vulnerability in KFinKart",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0637",
+   "source": "CERT-In",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "HIGH",
+   "cves": [
+    "CVE-2026-156523"
+   ]
+  },
+  {
+   "id": "CIVN-2026-0636",
+   "title": "Multiple Privilege Escalation Vulnerabilities in Acronis products",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0636",
+   "source": "CERT-In",
+   "published": "2026-12-30T00:00:00Z",
+   "severity": "HIGH",
+   "cves": [
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ]
+  },
+  {
+   "id": "cisa-cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials…",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "published": "2026-12-29T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2020-15175",
+    "CVE-2026-52728",
+    "CVE-2026-149358",
+    "CVE-2026-161211"
+   ]
+  },
+  {
+   "id": "cisa-cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing…",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "published": "2026-12-28T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-139968",
+    "CVE-2026-152654",
+    "CVE-2026-155261"
+   ]
+  },
+  {
+   "id": "cisa-cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the…",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "published": "2026-12-22T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ]
+  },
+  {
+   "id": "CIAD-2026-0067",
+   "title": "Multiple Vulnerabilities in Apple Products",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0067",
+   "source": "CERT-In",
+   "published": "2026-12-21T00:00:00Z",
+   "severity": "HIGH",
+   "cves": [
+    "CVE-2026-112579",
+    "CVE-2026-132383",
+    "CVE-2026-132473",
+    "CVE-2026-132556"
+   ]
+  },
+  {
+   "id": "cisa-cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use…",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "published": "2026-12-18T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-152070",
+    "CVE-2026-152079",
+    "CVE-2026-155111",
+    "CVE-2026-155112",
+    "CVE-2026-155117"
+   ]
+  },
+  {
+   "id": "CIAD-2026-0066",
+   "title": "Multiple Vulnerabilities in Oracle Products",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066",
+   "source": "CERT-In",
+   "published": "2026-12-18T00:00:00Z",
+   "severity": "CRITICAL",
+   "cves": []
+  },
+  {
+   "id": "cisa-icsma-26-351-02",
+   "title": "Oxford Instruments Imaris Viewer",
+   "summary": "Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read…",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-155310",
+    "CVE-2026-155311"
+   ]
+  },
+  {
+   "id": "cisa-icsma-26-351-01",
+   "title": "OFFIS DCMTK",
+   "summary": "Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without…",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-125131",
+    "CVE-2026-44031"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-09",
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "summary": "Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-149932",
+    "CVE-2026-149933",
+    "CVE-2026-149934",
+    "CVE-2026-149935",
+    "CVE-2026-149936",
+    "CVE-2026-149937"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-08",
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "summary": "Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-147761"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-07",
+   "title": "Tenda Technology Co. HG15",
+   "summary": "Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-134905",
+    "CVE-2026-146410"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-06",
+   "title": "Netis Systems MW5360",
+   "summary": "Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-144285"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-05",
+   "title": "Lantronix Inc. EDS5000",
+   "summary": "Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-147700"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-04",
+   "title": "LPD-MAX LPD-503",
+   "summary": "Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-123793"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-03",
+   "title": "Inductive Automation Ignition",
+   "summary": "Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-146833"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-02",
+   "title": "DPS Telecom NetGuardian832-G5",
+   "summary": "Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-134590",
+    "CVE-2026-134906",
+    "CVE-2026-134911",
+    "CVE-2026-140328",
+    "CVE-2026-140438",
+    "CVE-2026-140439",
+    "CVE-2026-141678",
+    "CVE-2026-144494",
+    "CVE-2026-144495",
+    "CVE-2026-146742",
+    "CVE-2026-146745",
+    "CVE-2026-146852",
+    "CVE-2026-147462",
+    "CVE-2026-147468",
+    "CVE-2026-147469",
+    "CVE-2026-149190"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-351-01",
+   "title": "Crebri Technologies ERP",
+   "summary": "Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+   "source": "CISA",
+   "published": "2026-12-17T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-147536"
+   ]
+  },
+  {
+   "id": "CIAD-2026-0065",
+   "title": "Multiple Vulnerabilities in SAP Products",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0065",
+   "source": "CERT-In",
+   "published": "2026-12-17T00:00:00Z",
+   "severity": "CRITICAL",
+   "cves": [
+    "CVE-2026-120171",
+    "CVE-2026-120164",
+    "CVE-2026-109795",
+    "CVE-2026-40477",
+    "CVE-2026-40478",
+    "CVE-2026-41901",
+    "CVE-2026-120166",
+    "CVE-2026-120172",
+    "CVE-2026-91403",
+    "CVE-2026-120161",
+    "CVE-2026-120008",
+    "CVE-2026-111497",
+    "CVE-2026-106069",
+    "CVE-2026-105482",
+    "CVE-2026-89109",
+    "CVE-2026-54874",
+    "CVE-2026-63072",
+    "CVE-2026-63074",
+    "CVE-2026-63076",
+    "CVE-2026-120174",
+    "CVE-2026-66769",
+    "CVE-2026-89132",
+    "CVE-2026-109792",
+    "CVE-2026-89123",
+    "CVE-2026-120162",
+    "CVE-2026-120179",
+    "CVE-2026-109806",
+    "CVE-2026-109807",
+    "CVE-2026-135833",
+    "CVE-2026-135834"
+   ]
+  },
+  {
+   "id": "cisa-cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper…",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "source": "CISA",
+   "published": "2026-12-16T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2022-0342",
+    "CVE-2022-26771",
+    "CVE-2022-32793",
+    "CVE-2023-45648",
+    "CVE-2024-3157",
+    "CVE-2024-25608",
+    "CVE-2024-37152",
+    "CVE-2024-38474",
+    "CVE-2025-4123",
+    "CVE-2025-4388",
+    "CVE-2025-4576",
+    "CVE-2025-29927",
+    "CVE-2025-46337",
+    "CVE-2025-54249",
+    "CVE-2026-58072",
+    "CVE-2026-58073",
+    "CVE-2026-41225",
+    "CVE-2026-86934",
+    "CVE-2026-120017",
+    "CVE-2026-131524",
+    "CVE-2026-142383",
+    "CVE-2026-145705"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-18",
+   "title": "Siemens debsbom",
+   "summary": "debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions of Siemens…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-137897"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-17",
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "summary": "WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-81572",
+    "CVE-2026-81573",
+    "CVE-2026-81574",
+    "CVE-2026-81575",
+    "CVE-2026-81576"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-16",
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "summary": "Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. The…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-121004",
+    "CVE-2026-121005"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-15",
+   "title": "Siemens SIMATIC S7-1500",
+   "summary": "SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-136161",
+    "CVE-2026-136162"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-13",
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "summary": "SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-133110",
+    "CVE-2026-135681",
+    "CVE-2026-136204"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-12",
+   "title": "Siemens SICAM FCM Configurator",
+   "summary": "SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (CVE-2026-121879)…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-121879"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-06",
+   "title": "Siemens Building X Access for Android/iOS",
+   "summary": "Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-101194",
+    "CVE-2026-101199"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-05",
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "summary": "Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-132613"
+   ]
+  },
+  {
+   "id": "cisa-icsa-26-349-03",
+   "title": "Schneider Electric Google Brotli Decoder",
+   "summary": "Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft.NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an…",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "source": "CISA",
+   "published": "2026-12-15T12:00:00Z",
+   "severity": null,
+   "cves": [
+    "CVE-2026-111497"
+   ]
+  }
+ ]
+}
