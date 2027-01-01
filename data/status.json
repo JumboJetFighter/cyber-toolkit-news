@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "checked_at": "2026-12-31T23:37:02Z",
+ "checked_at": "2027-01-01T06:31:22Z",
  "sources": {
   "The Hacker News": {
-   "last_success": "2026-12-31T23:37:02Z",
+   "last_success": "2027-01-01T06:31:22Z",
    "ok": true,
    "error": null
   },
   "KrebsOnSecurity": {
-   "last_success": "2026-12-31T23:37:02Z",
+   "last_success": "2027-01-01T06:31:22Z",
    "ok": true,
    "error": null
   },

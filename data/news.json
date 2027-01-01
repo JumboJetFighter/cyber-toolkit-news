@@ -1,7 +1,36 @@
 {
  "schema": 1,
- "updated_at": "2026-12-31T23:37:02Z",
+ "updated_at": "2027-01-01T06:31:22Z",
  "items": [
+  {
+   "id": "thn-be7ca6734dad1b28",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added…",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T05:47:13Z",
+   "categories": [
+    "vulnerabilities"
+   ],
+   "cves": [
+    "CVE-2026-160777"
+   ]
+  },
+  {
+   "id": "thn-466411540763a744",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an…",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T02:03:26Z",
+   "categories": [
+    "ransomware",
+    "breaches",
+    "ai",
+    "vulnerabilities"
+   ],
+   "cves": []
+  },
   {
    "id": "thn-dfc2bca2489a669a",
    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
