@@ -1,7 +1,49 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T06:46:05Z",
+ "updated_at": "2027-01-01T16:38:35Z",
  "items": [
+  {
+   "id": "CIVN-2027-0004",
+   "title": "Multiple Vulnerabilities in eMudhra emBridge",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2027-0004",
+   "source": "CERT-In",
+   "published": "2027-01-01T00:00:00Z",
+   "severity": "HIGH",
+   "cves": [
+    "CVE-2026-148694",
+    "CVE-2026-148695",
+    "CVE-2026-146496"
+   ]
+  },
+  {
+   "id": "CIVN-2027-0003",
+   "title": "Multiple Vulnerabilities in Apache ActiveMQ Classic",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2027-0003",
+   "source": "CERT-In",
+   "published": "2027-01-01T00:00:00Z",
+   "severity": "CRITICAL",
+   "cves": [
+    "CVE-2026-149118",
+    "CVE-2026-142467",
+    "CVE-2026-147401",
+    "CVE-2026-148904",
+    "CVE-2026-148953",
+    "CVE-2026-148989",
+    "CVE-2026-149112",
+    "CVE-2026-149146",
+    "CVE-2026-151796",
+    "CVE-2026-151800",
+    "CVE-2026-151882",
+    "CVE-2026-153094",
+    "CVE-2026-154290",
+    "CVE-2026-154292",
+    "CVE-2026-154346",
+    "CVE-2026-155805",
+    "CVE-2026-158212"
+   ]
+  },
   {
    "id": "cisa-cisa-adds-one-known-exploited-vulnerability-catalog",
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
