@@ -1,7 +1,71 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T06:31:22Z",
+ "updated_at": "2027-01-01T15:17:58Z",
  "items": [
+  {
+   "id": "thn-f70d61ed017db5a8",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise…",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T11:30:00Z",
+   "categories": [
+    "vulnerabilities",
+    "ai"
+   ],
+   "cves": []
+  },
+  {
+   "id": "thn-11c38d95ae146e62",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI…",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T11:20:28Z",
+   "categories": [
+    "ai",
+    "malware",
+    "vulnerabilities"
+   ],
+   "cves": []
+  },
+  {
+   "id": "thn-2af8dee2903e13a3",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude…",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T10:32:44Z",
+   "categories": [
+    "ai"
+   ],
+   "cves": []
+  },
+  {
+   "id": "thn-98d3e29258be9eec",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers…",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T07:02:29Z",
+   "categories": [
+    "breaches",
+    "vulnerabilities"
+   ],
+   "cves": []
+  },
+  {
+   "id": "thn-64e59c38ea92d225",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain…",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "The Hacker News",
+   "published": "2027-01-01T06:54:38Z",
+   "categories": [
+    "breaches"
+   ],
+   "cves": []
+  },
   {
    "id": "thn-be7ca6734dad1b28",
    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
