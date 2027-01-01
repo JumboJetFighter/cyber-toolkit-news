@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2027-01-01T16:38:35Z",
+ "updated_at": "2027-01-01T23:33:23Z",
  "items": [
   {
    "id": "CIVN-2027-0004",
@@ -42,6 +42,30 @@
     "CVE-2026-154346",
     "CVE-2026-155805",
     "CVE-2026-158212"
+   ]
+  },
+  {
+   "id": "CIVN-2027-0002",
+   "title": "Multiple Vulnerabilities in VMware Products",
+   "summary": "",
+   "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2027-0002",
+   "source": "CERT-In",
+   "published": "2027-01-01T00:00:00Z",
+   "severity": "CRITICAL",
+   "cves": [
+    "CVE-2026-149566",
+    "CVE-2026-149556",
+    "CVE-2026-149557",
+    "CVE-2026-149558",
+    "CVE-2026-149559",
+    "CVE-2026-149560",
+    "CVE-2026-149561",
+    "CVE-2026-149562",
+    "CVE-2026-149563",
+    "CVE-2026-149564",
+    "CVE-2026-149565",
+    "CVE-2026-149567",
+    "CVE-2026-149568"
    ]
   },
   {
