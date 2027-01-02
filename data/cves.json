@@ -1,7 +1,197 @@
 {
  "schema": 1,
- "updated_at": "2027-01-02T06:00:25Z",
+ "updated_at": "2027-01-02T13:36:08Z",
  "items": [
+  {
+   "id": "CVE-2027-26742",
+   "title": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in bobbingwide oik oik allows Code…",
+   "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in bobbingwide oik oik allows Code Injection.This issue affects oik: from n/a before 4.17.0.",
+   "score": 4.3,
+   "severity": "MEDIUM",
+   "cvss": "3.1",
+   "published": "2027-01-02T07:18:04Z",
+   "modified": "2027-01-02T07:18:05Z",
+   "products": [
+    "bobbingwide oik"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://patchstack.com/database/wordpress/plugin/oik/vulnerability/wordpress-oik-plugin-4-17-0-content-injection-vulnerability?_s_id=cve"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26742"
+  },
+  {
+   "id": "CVE-2026-164012",
+   "title": "In Northstar Web Browser before 1.0.16, a page could set data-nd-file-path on a file input and consequently use input.files to read a…",
+   "description": "In Northstar Web Browser before 1.0.16, a page could set data-nd-file-path on a file input and consequently use input.files to read a local file, aka an attribute filter bypass.",
+   "score": 7.5,
+   "severity": "HIGH",
+   "cvss": "3.1",
+   "published": "2027-01-02T07:18:04Z",
+   "modified": "2027-01-02T07:18:04Z",
+   "products": [
+    "nordstjernen Northstar Web Browser"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://bugs.debian.org/cgi-bin/bugreport.cgi?att=1;bug=1142659;filename=FINDINGS.md;msg=55",
+    "https://github.com/nordstjernen-web/northstar-web-browser/pull/24",
+    "https://github.com/nordstjernen-web/northstar-web-browser/pull/24/changes/a4a58762f6613ad994c3fab30d420df25dfa34fc",
+    "https://github.com/nordstjernen-web/northstar-web-browser/releases/tag/1.0.16"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-164012"
+  },
+  {
+   "id": "CVE-2026-163816",
+   "title": "A vulnerability was detected in TRENDnet TEW-752DRU 1.03B01",
+   "description": "A vulnerability was detected in TRENDnet TEW-752DRU 1.03B01. This vulnerability affects unknown code of the file /htdocs/cgibin of the component Web Management Backend. The manipulation results in null pointer dereference. The attack may be performed from remote. The exploit is now public and may be used.",
+   "score": 7.5,
+   "severity": "HIGH",
+   "cvss": "3.1",
+   "published": "2027-01-02T07:18:03Z",
+   "modified": "2027-01-02T07:18:04Z",
+   "products": [
+    "TRENDnet TEW-752DRU"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://github.com/Zhaoyang-haha/TEW-752DRU-cves/tree/main/TEW752DRU-F6",
+    "https://vuldb.com/cve/CVE-2026-163816",
+    "https://vuldb.com/submit/1175321",
+    "https://vuldb.com/vuln/468439",
+    "https://vuldb.com/vuln/468439/cti"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163816"
+  },
+  {
+   "id": "CVE-2026-163815",
+   "title": "A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01",
+   "description": "A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects an unknown part of the component WAN Handler. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.",
+   "score": 9.9,
+   "severity": "CRITICAL",
+   "cvss": "3.1",
+   "published": "2027-01-02T07:18:02Z",
+   "modified": "2027-01-02T07:18:03Z",
+   "products": [
+    "TRENDnet TEW-752DRU"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://github.com/Zhaoyang-haha/TEW-752DRU-cves/tree/main/TEW752DRU-F16",
+    "https://vuldb.com/cve/CVE-2026-163815",
+    "https://vuldb.com/submit/1175320",
+    "https://vuldb.com/vuln/468438",
+    "https://vuldb.com/vuln/468438/cti"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163815"
+  },
+  {
+   "id": "CVE-2027-26797",
+   "title": "In Vercel Workflow @workflow/web through 5.6.11, users can sometimes recover live webhook hook tokens from RunUsage span names because…",
+   "description": "In Vercel Workflow @workflow/web through 5.6.11, users can sometimes recover live webhook hook tokens from RunUsage span names because fetchRunUsage is not blocked. A read-only authenticated web UI user obtains a live webhook bearer token intended to be a write capability. The token alone authorizes the public workflow webhook route, and thus the user can resume a paused workflow, which has security relevance in some situations.",
+   "score": 6.0,
+   "severity": "MEDIUM",
+   "cvss": "4.0",
+   "published": "2027-01-02T06:18:05Z",
+   "modified": "2027-01-02T06:18:05Z",
+   "products": [
+    "Vercel Workflow"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://github.com/heiyu-sec/cve-advisories/blob/master/advisories/2027-workflow-readonly-runusage-hook-token-leak.md"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26797"
+  },
+  {
+   "id": "CVE-2027-26796",
+   "title": "Warden in Overwatch through 2.26.0.1.156318 on Windows has a heap-based buffer overflow in fnAcReceiveWmpContainer",
+   "description": "Warden in Overwatch through 2.26.0.1.156318 on Windows has a heap-based buffer overflow in fnAcReceiveWmpContainer. This occurs before RSA-2048 signature validation is performed.",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "cvss": "3.1",
+   "published": "2027-01-02T06:18:05Z",
+   "modified": "2027-01-02T06:18:05Z",
+   "products": [
+    "Blizzard Overwatch"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://gist.github.com/stugmi/09e8ccdbfb8385c817a30374bd6d7471"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26796"
+  },
+  {
+   "id": "CVE-2026-163814",
+   "title": "A weakness has been identified in TRENDnet TEW-752DRU 1.03B01",
+   "description": "A weakness has been identified in TRENDnet TEW-752DRU 1.03B01. Affected by this issue is some unknown functionality of the file /htdocs/cgibin of the component SEAMA Firmware Upload Handler. Executing a manipulation can lead to file inclusion. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks.",
+   "score": 9.9,
+   "severity": "CRITICAL",
+   "cvss": "3.1",
+   "published": "2027-01-02T06:18:04Z",
+   "modified": "2027-01-02T06:18:04Z",
+   "products": [
+    "TRENDnet TEW-752DRU"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://github.com/Zhaoyang-haha/TEW-752DRU-cves/tree/main/TEW752DRU-F8",
+    "https://vuldb.com/cve/CVE-2026-163814",
+    "https://vuldb.com/submit/1175319",
+    "https://vuldb.com/vuln/468437",
+    "https://vuldb.com/vuln/468437/cti"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163814"
+  },
+  {
+   "id": "CVE-2026-163813",
+   "title": "A security flaw has been discovered in LibRaw up to 0.22.3",
+   "description": "A security flaw has been discovered in LibRaw up to 0.22.3. Affected by this vulnerability is the function parse_tiff_ifd of the file src/metadata/tiff.cpp of the component TIFF Tag 0xc619 BlackLevelRepeatDim Handler. Performing a manipulation results in integer overflow. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The patch is named 6318528b27f520ad329fdd2f99e90c562145270f. To fix this issue, it is recommended to deploy a patch.",
+   "score": 4.3,
+   "severity": "MEDIUM",
+   "cvss": "3.1",
+   "published": "2027-01-02T06:18:04Z",
+   "modified": "2027-01-02T06:18:04Z",
+   "products": [
+    "LibRaw"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://github.com/LibRaw/LibRaw/",
+    "https://github.com/LibRaw/LibRaw/commit/6318528b27f520ad329fdd2f99e90c562145270f",
+    "https://github.com/LibRaw/LibRaw/issues/933",
+    "https://vuldb.com/cve/CVE-2026-163813",
+    "https://vuldb.com/submit/1175278"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163813"
+  },
+  {
+   "id": "CVE-2026-132052",
+   "title": "The WCFM WordPress plugin before 1.6.4 does not check that an order belongs to the requesting vendor before returning or adding order…",
+   "description": "The WCFM WordPress plugin before 1.6.4 does not check that an order belongs to the requesting vendor before returning or adding order notes through its REST API, allowing any Store Vendor to read the notes of every order in the marketplace, including private notes, and to add notes, including customer notes that are emailed to the order's customer, to orders belonging to other vendors.",
+   "score": null,
+   "severity": null,
+   "cvss": null,
+   "published": "2027-01-02T06:18:03Z",
+   "modified": "2027-01-02T06:18:03Z",
+   "products": [
+    "WCFM"
+   ],
+   "exploited": false,
+   "action": null,
+   "references": [
+    "https://wpscan.com/vulnerability/d142c9ea-a044-45fe-b496-193b02c32cbe/"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132052"
+  },
   {
    "id": "CVE-2026-163812",
    "title": "A vulnerability was identified in koala-framework up to 5.4",
@@ -1551,29 +1741,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163801"
   },
   {
-   "id": "CVE-2026-163800",
-   "title": "A vulnerability was detected in D-Link DAP-1360 6.15E.UB01/6.08b01",
-   "description": "A vulnerability was detected in D-Link DAP-1360 6.15E.UB01/6.08b01. The impacted element is an unknown function of the file /cgi-bin/webupg of the component webupg. The manipulation results in path traversal. It is possible to launch the attack remotely. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
-   "score": 4.3,
-   "severity": "MEDIUM",
-   "cvss": "3.1",
-   "published": "2027-01-01T21:18:03Z",
-   "modified": "2027-01-01T21:18:03Z",
-   "products": [
-    "D-Link DAP-1360"
-   ],
-   "exploited": false,
-   "action": null,
-   "references": [
-    "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/d-link/dap-1360/6.15e.ub01__latest_firmware__eol__also_verified_on_6.08b01/DAP1360-F2",
-    "https://vuldb.com/cve/CVE-2026-163800",
-    "https://vuldb.com/submit/1174676",
-    "https://vuldb.com/vuln/468421",
-    "https://vuldb.com/vuln/468421/cti"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163800"
-  },
-  {
    "id": "CVE-2026-163799",
    "title": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01",
    "description": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
@@ -1597,52 +1764,6 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163799"
   },
   {
-   "id": "CVE-2026-163798",
-   "title": "A weakness has been identified in birdLark LarkMidTable 2.1.2",
-   "description": "A weakness has been identified in birdLark LarkMidTable 2.1.2. Impacted is the function getDataSource of the file larkmidtable-web/larkmt-admin/src/main/java/com/larkmt/cn/admin/tool/query/BaseQueryTool.java of the component larkmt-admin. Executing a manipulation of the argument jdbcUrl/jdbcDriverClass can lead to code injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
-   "score": 6.3,
-   "severity": "MEDIUM",
-   "cvss": "3.1",
-   "published": "2027-01-01T21:18:02Z",
-   "modified": "2027-01-01T21:18:03Z",
-   "products": [
-    "birdLark LarkMidTable"
-   ],
-   "exploited": false,
-   "action": null,
-   "references": [
-    "https://github.com/birdLark/LarkMidTable/",
-    "https://github.com/birdLark/LarkMidTable/issues/135",
-    "https://vuldb.com/cve/CVE-2026-163798",
-    "https://vuldb.com/submit/1174650",
-    "https://vuldb.com/vuln/468419"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163798"
-  },
-  {
-   "id": "CVE-2026-163797",
-   "title": "A security flaw has been discovered in mangoDataAi mango-Data up to 3d3caf12e5bd2bf92856d169ad313ef874535c14",
-   "description": "A security flaw has been discovered in mangoDataAi mango-Data up to 3d3caf12e5bd2bf92856d169ad313ef874535c14. This issue affects the function executeQuery of the file DataSourceServiceImpl.java of the component Data Source Query Endpoint. Performing a manipulation of the argument url results in deserialization. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The project was informed of the problem early through an issue report but has not responded yet.",
-   "score": 6.3,
-   "severity": "MEDIUM",
-   "cvss": "3.1",
-   "published": "2027-01-01T21:18:02Z",
-   "modified": "2027-01-01T21:18:02Z",
-   "products": [
-    "mangoDataAi mango-Data"
-   ],
-   "exploited": false,
-   "action": null,
-   "references": [
-    "https://github.com/mangoDataAi/mango-Data/",
-    "https://github.com/mangoDataAi/mango-Data/issues/9",
-    "https://vuldb.com/cve/CVE-2026-163797",
-    "https://vuldb.com/submit/1174644",
-    "https://vuldb.com/vuln/468418"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163797"
-  },
-  {
    "id": "CVE-2026-163990",
    "title": "lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write.htaccess files and…",
    "description": "lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write.htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege escalation to root. lscgid runs as root and, before switching to the unprivileged CGI uid, calls fixStderrLogPermission(), which lstat()s the path taken from the internal LS_STDERR_LOG environment variable and then open()s that path as root and dup2()s the descriptor onto the CGI's stderr (fd 2). The check only requires that the target exists, is not a symbolic link, and is owned by a uid different from the CGI uid. LiteSpeed Web Server normally sets LS_STDERR_LOG itself, but an attacker can override this through.htaccess 'SetEnv LS_STDERR_LOG ' or a RewriteRule with the '[E=LS_STDERR_LOG: ]' flag on OpenLiteSpeed (which does not process…",
@@ -1662,29 +1783,6 @@
     "https://www.litespeedtech.com/products/litespeed-web-server/release-log"
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163990"
-  },
-  {
-   "id": "CVE-2026-163796",
-   "title": "A vulnerability was identified in GPAC 26.07.0",
-   "description": "A vulnerability was identified in GPAC 26.07.0. This vulnerability affects the function sh_apply/sv_apply of the file src/compositor/mpeg4_form.c of the component MPEG Form Layout Constraint Handlers. Such manipulation leads to out-of-bounds read. The attack can be executed remotely. The exploit is publicly available and might be used. The pull request to fix this issue awaits acceptance.",
-   "score": 4.3,
-   "severity": "MEDIUM",
-   "cvss": "3.1",
-   "published": "2027-01-01T20:18:35Z",
-   "modified": "2027-01-01T20:18:35Z",
-   "products": [
-    "GPAC"
-   ],
-   "exploited": false,
-   "action": null,
-   "references": [
-    "https://github.com/gpac/gpac/",
-    "https://github.com/gpac/gpac/issues/4194",
-    "https://github.com/gpac/gpac/pull/4252",
-    "https://github.com/user-attachments/files/36533427/poc.zip",
-    "https://vuldb.com/cve/CVE-2026-163796"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163796"
   },
   {
    "id": "CVE-2026-162597",
@@ -4694,95 +4792,6 @@
     "https://github.com/PrzemekSkw/imagemagick-webui/security/advisories/GHSA-jp5f-6fpj-q869"
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163631"
-  },
-  {
-   "id": "CVE-2026-163630",
-   "title": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login…",
-   "description": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to impersonate that user and read, modify, or delete their images, even with REQUIRE_LOGIN enabled.",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "cvss": "3.1",
-   "published": "2026-12-31T19:18:38Z",
-   "modified": "2026-12-31T19:18:38Z",
-   "products": [
-    "PrzemekSkw imagemagick-webui"
-   ],
-   "exploited": false,
-   "action": null,
-   "references": [
-    "https://github.com/PrzemekSkw/imagemagick-webui/blob/v1.1.9/backend/app/core/config.py",
-    "https://github.com/PrzemekSkw/imagemagick-webui/blob/v1.1.9/docker-compose.yml",
-    "https://github.com/PrzemekSkw/imagemagick-webui/commit/0883fb544123f3ff6cf31243d0676f46832ac20a",
-    "https://github.com/PrzemekSkw/imagemagick-webui/pull/133",
-    "https://github.com/PrzemekSkw/imagemagick-webui/releases/tag/v1.1.10"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163630"
-  },
-  {
-   "id": "CVE-2026-163629",
-   "title": "Gameyfin 2.7.0 before 2.8.3 contains an improper authentication vulnerability in SSO account linking that allows authenticated…",
-   "description": "Gameyfin 2.7.0 before 2.8.3 contains an improper authentication vulnerability in SSO account linking that allows authenticated low-privileged users to gain administrator rights by renaming their account. Attackers can rename their account via UserService.updateUser() to an administrator's provider user name before that admin's first SSO sign-in, binding admin roles to their session and API token.",
-   "score": 7.1,
-   "severity": "HIGH",
-   "cvss": "3.1",
-   "published": "2026-12-31T19:18:38Z",
-   "modified": "2026-12-31T19:18:38Z",
-   "products": [
-    "gameyfin"
-   ],
-   "exploited": false,
-   "action": null,
-   "references": [
-    "https://github.com/gameyfin/gameyfin/blob/v2.8.2/app/src/main/kotlin/org/gameyfin/app/core/security/SsoAuthenticationSuccessHandler.kt",
-    "https://github.com/gameyfin/gameyfin/blob/v2.8.2/app/src/main/kotlin/org/gameyfin/app/users/UserService.kt",
-    "https://github.com/gameyfin/gameyfin/commit/9bea7609b719e1ad4c27901d71a032518734984e",
-    "https://github.com/gameyfin/gameyfin/releases/tag/v2.8.3",
-    "https://github.com/gameyfin/gameyfin/security/advisories/GHSA-gghf-h2jm-qgwj"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163629"
-  },
-  {
-   "id": "CVE-2026-163626",
-   "title": "JimuBI 2.5.0 before 2.5.6 contains a missing authorization vulnerability that allows unauthenticated attackers to read dashboard…",
-   "description": "JimuBI 2.5.0 before 2.5.6 contains a missing authorization vulnerability that allows unauthenticated attackers to read dashboard definitions via the /drag/page/queryById and /drag/view endpoints. Attackers supplying a known or guessed page id can obtain component configurations, data-source bindings, external API URLs, and protectionCode values to view restricted dashboards.",
-   "score": 7.5,
-   "severity": "HIGH",
-   "cvss": "3.1",
-   "published": "2026-12-31T19:18:37Z",
-   "modified": "2026-12-31T19:18:37Z",
-   "products": [
-    "jeecgboot JimuBI"
-   ],
-   "exploited": false,
-   "action": null,
-   "references": [
-    "https://github.com/jeecgboot/JeecgBoot/security/advisories/GHSA-g663-2fcq-qq94",
-    "https://repo1.maven.org/maven2/org/jeecgframework/jimureport/jimubi-spring-boot3-starter/2.5.6/",
-    "https://www.vulncheck.com/advisories/jimubi-2.5.0-before-2.5.6-missing-authorization-via-drag-page-querybyid"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163626"
-  },
-  {
-   "id": "CVE-2026-163604",
-   "title": "In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets…",
-   "description": "In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToAssets, relatedToCategories, relatedToTags and relatedToUsers GraphQL arguments to the element type’s resolver, which calls a query method for each criteria key. When Dev Mode is off, Craft doesn’t reject fields that the type they’re selected on doesn’t define, so their arguments aren’t validated, nor are the arguments of the fields within them, but eager loading still passes them to these handlers and to eager-loading queries. A request to /actions/graphql/api can therefore call query methods such as andWhere() with raw SQL, or attachBehaviors() with arbitrary object configuration.",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "cvss": "3.1",
-   "published": "2026-12-31T18:19:43Z",
-   "modified": "2026-12-31T18:19:43Z",
-   "products": [
-    "craftcms cms"
-   ],
-   "exploited": false,
-   "action": null,
-   "references": [
-    "https://github.com/craftcms/cms",
-    "https://github.com/craftcms/cms/releases/tag/5.12.8",
-    "https://github.com/craftcms/cms/security/advisories/GHSA-846q-854f-jh7g",
-    "https://www.hckrt.com/hacktivity/HCKRT-WDKKQE"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163604"
   },
   {
    "id": "CVE-2026-160619",
